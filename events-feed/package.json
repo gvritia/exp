@@ -1,0 +1,19 @@
+{
+  "name": "event-feed",
+  "version": "1.0.0",
+  "description": "Пример учебного Express-приложения: лента событий",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
